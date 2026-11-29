@@ -1,5 +1,5 @@
 # 20x Class D Pilot Rules
 
-!!! bug "to be added"
+!!! bug "The Class D Pilot rules have not been finalized yet!"
 
-    pete needs to finalize these in machine-readable and create a generator for this site to show them.
+    Target date is Tuesday, December 8, 2026. Please monitor this site's [changelog](../changelog.md) for updates.

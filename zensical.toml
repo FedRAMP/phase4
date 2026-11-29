@@ -30,11 +30,11 @@ nav = [
   ] },
   { "Agency Cloud Use Pilot" = [
     "use/index.md",
-    { "Background" = "use/background.md" },
-    { "Schedule" = "use/schedule.md" },
-    { "Participation" = "use/participation.md" },
-    { "Who's In" = "use/who.md" },
-    { "Documentation" = "d/docs.md" },
+#    { "Background" = "use/background.md" },
+#    { "Schedule" = "use/schedule.md" },
+#    { "Participation" = "use/participation.md" },
+#    { "Who's In" = "use/who.md" },
+#    { "Documentation" = "d/docs.md" },
   ] },
   { "A-130 Class G Pilot" = [
     "g/index.md",

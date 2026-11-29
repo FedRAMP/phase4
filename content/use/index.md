@@ -1,8 +1,12 @@
 # Agency Cloud Authorization Management Framework Pilot
 
-!!! bug "placeholder"
-
 !!! info "The Agency Cloud Authorization Management Framework Pilot is an internal government initiative."
+
+!!! bug "FedRAMP is still finalizing information and rules for the FedRAMP Cloud Authorization Management Framework and the objectives for the Agency Use Pilot."
+
+    Target date for publishing more information is Thursday, December 10, 2026. Please monitor this site's [changelog](../changelog.md) for updates.
+
+<!--
 
 ---
 
@@ -55,3 +59,4 @@ Learn more at [Related RFCs](rfcs.md){ data-preview }
 ---
 
 
+-->
