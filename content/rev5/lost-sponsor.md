@@ -25,7 +25,7 @@ Your offering must have met **at least one** of these conditions between January
 
 You must schedule a discussion with FedRAMP to verify you are eligible to apply and notify us of your intent to submit an application for Program Certification:
 
-- Use this form to begin the pre-application process
+- Use the "[[CSPs] Rev5 Lost Sponsor Form](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52061181133979)" to begin the pre-application process - do **not** email info@.
 - Stand by for FedRAMP to contact you and schedule a meeting to review your materials and discuss eligibility
 
 ## Application Process
