@@ -1,6 +1,10 @@
-# Lost Sponsor
+# Lost Sponsor (Cohort 2)
 
-If your offering lost its agency sponsor or completed an assessment in anticipation of sponsorship, you may qualify to apply directly to FedRAMP for Rev5 Program Certification.
+If your offering lost its agency sponsor or completed an assessment in anticipation of sponsorship, you may qualify to apply directly to FedRAMP for Rev5 Program Certification in Lost Sponsor Cohort 2.
+
+!!! tip "If you were already approved by FedRAMP for Lost Sponsor before November 2026 then you are in Cohort 1!"
+
+    Cohort 1 Lost Sponsor applicants should continue to the follow the most recent instructions received from FedRAMP. The rules below, including CR26 compliance/etc., **do not apply to Cohort 1.** Thank you for participating in the Lost Sponsor initiative, carry on!
 
 ## Eligibility
 
@@ -47,7 +51,7 @@ The following quick references will help providers understand where to focus the
 | Ruleset | Grace Period for Corrective Action | Notes |
 | -- | -- | -- |
 | [MKT (Marketplace Listing)](https://www.fedramp.gov/2026/reference/marketplace-listing/#general-provider-responsibilities)  | None | Please ensure you have an Initial Implementation Phase listing in place if you are not otherwise listed on the Marketplace. |
-| [CPO (Certification Package Overview)](https://www.fedramp.gov/2026/reference/certification-package-overview/) |  None | You must address all applicable CPO rules in your application (some aspects of CPO-CSO-OVR (Overview of the Cloud Service Offering) may not apply if there is a partial implementation in other areas). |
+| [CPO (Certification Package Overview)](https://www.fedramp.gov/2026/reference/certification-package-overview/) |  None | You must address all applicable CPO rules in your application, but some aspects of CPO-CSO-OVR (Overview of the Cloud Service Offering) may not apply if there is a partial implementation in other areas. |
 | [SCG (Secure Configuration Guide)](https://www.fedramp.gov/2026/reference/secure-configuration-guide/) | None | This has been mandatory since early 2026, you should already have it done. |
 | [MAS (Minimum Assessment Scope)](https://www.fedramp.gov/2026/reference/minimum-assessment-scope/) | None | Transition to the MAS from a historical boundary approach will benefit all cloud service providers. |
 | [CMU (Cryptographic Module Use)](https://www.fedramp.gov/2026/reference/cryptographic-module-use/)  | None | This should already be baked into the cloud service offering's approach. |
