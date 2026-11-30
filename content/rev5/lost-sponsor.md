@@ -11,7 +11,7 @@ If your offering lost its agency sponsor or completed an assessment in anticipat
 Your offering must have met **at least one** of these conditions between January 2025 and December 2026:
 
 - Your offering was Agency Auth In Process on the FedRAMP Marketplace and lost its agency sponsorship.
-- Your offering completed a full FedRAMP assessment, including a Security Assessment Plan (SAP) and Security Assessment Report (SAR), under an informal agreement with an agency to initiate In Process status once the assessment was complete.
+- Your offering completed a full FedRAMP assessment, including a Security Assessment Plan (SAP) and Security Assessment Report (SAR), under an informal agreement with an agency to initiate In Process status once the assessment was complete... but the agency wasn't able to follow through.
 
 ## Application Timelines
 
