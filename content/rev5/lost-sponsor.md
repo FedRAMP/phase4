@@ -34,7 +34,13 @@ FedRAMP expects all cloud services applying for a Program Certification under th
 
 Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
 
-The following quick reference will help providers understand where to focus their effort in preparing a CR26-compliant application.
+The following quick references will help providers understand where to focus their effort in preparing a CR26-compliant application.
+
+!!! warning "FedRAMP will be flexible in some cases depending on the amount of prior progress."
+
+    A cloud service that completed a full legacy Rev5 ATO process all the way down to the final signature but then lost the sponsor can request an initial Program Certification with Corrective Action Plans to adopt CR26 over the next year because they have already completed everything.
+
+    A cloud service that lost their sponsor before finishing a full independent assessment or building a complete Certification Package would be expected to implement CR26 rules since they never completed the work against the legacy process.
 
 ### Rulesets That Must Be Fully Implemented
 
