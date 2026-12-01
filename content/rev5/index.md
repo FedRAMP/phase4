@@ -49,7 +49,7 @@ Learn more at [Ready Conversion](ready.md){ data-preview }
 
 ## :lucide-monitor-cloud:{ .xl .middle .empty } **Li-SaaS Conversion**
 
-If your offering held an active Rev5 Li-SaaS Certification in 2026 and you have been preparing for full Rev5 Class B or C Certification, you can apply for conversion with a complete CR26-compliant package.
+If your offering held an active Rev5 Li-SaaS Certification in 2026 and you have been preparing for full Rev5 Class B or C Certification, you can apply for a FedRAMP Rev5 Program Certification.
 
 **Deadline for Li-SaaS Conversion Program Certification:** April 26, 2027
 

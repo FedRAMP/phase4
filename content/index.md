@@ -13,8 +13,7 @@ At the completion of Phase 4, FedRAMP 20x will move into Phase 5 which will focu
 ## :lucide-cloud-cog:{ .xl .middle .stable } **20x Class D Pilot**
 
 Developing and testing assurance requirements for FedRAMP 20x Class D (High). The 20x Class D Pilot will start
-in January 2027 and is open to participants with a FedRAMP 20x Class C Certification who are selected by FedRAMP based on
-qualifications shown in a special application.
+in January 2027 and is open to qualifying participants.
 
 [20x Class D Pilot](d/index.md){ data-preview }
 

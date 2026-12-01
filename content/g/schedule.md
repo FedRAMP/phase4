@@ -8,7 +8,3 @@ FedRAMP recommends that agencies plan on developing their Class G Certification 
 | -- | -- | -- |
 | November 16, 2026 | April 26, 2027 | Agency providers develop Class G Certification packages for agency-provided offerings within the scope of this pilot. |
 | January 1, 2027  | June 10, 2027 | Agency providers may submit their Class G Certification package at any time during this period to apply for a Class G FedRAMP Certification. |
-| March 15 | March 26 | Participants submit their draft pilot package for initial review. |
-| May 17 | May 28 | Participants submit their pilot package for final review. |
-| June | June | Participants demonstrate their pilot package government-wide at FedRAMP Day. |
-| July | August | CR27 rules are finalized and published. |

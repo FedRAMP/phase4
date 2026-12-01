@@ -34,7 +34,7 @@ Conversion is available for **Rev5 Class B or Class C** only.
 
 | Date | Action |
 | -- | -- |
-| April 26, 2027 | Final day for submitting a full CR26-compliant application for FedRAMP Certification |
+| April 26, 2027 | Final day for submitting an application for FedRAMP Certification |
 
 ## Delta Assessments
 
@@ -42,7 +42,7 @@ If you have recently completed an annual assessment for Li-SaaS, you do not have
 
 ## Application Process
 
-FedRAMP expects all cloud services applying for a Program Certification under the Li-SaaS Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit a CR26-compliant application by April 26, 2027.
+FedRAMP expects all cloud services applying for a Program Certification under the Li-SaaS Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit an application by April 26, 2027.
 
 !!! tip "Applying for FedRAMP Certification"
 
@@ -50,7 +50,7 @@ FedRAMP expects all cloud services applying for a Program Certification under th
 
 Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
 
-The following quick references will help providers understand where to focus their effort in preparing a CR26-compliant application.
+The following quick references will help providers understand where to focus their effort in preparing an application.
 
 !!! warning "FedRAMP will be flexible in some cases depending on demonstrated progress and commitment."
 

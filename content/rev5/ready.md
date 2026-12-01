@@ -35,15 +35,15 @@ Your offering must have met **at least one** of these conditions between January
 
 ## Application Timelines
 
-Ready Conversion does not require pre-application but [contacting FedRAMP using this form](ADDME) to confirm eligibility is recommended. Eligible cloud services can apply for a FedRAMP Rev5 Program Certification once they have a full CR26-compliant Certification Package and have met all requirements for FedRAMP Certification.
+Ready Conversion does not require pre-application but [contacting FedRAMP using this form](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459) to confirm eligibility is recommended. Eligible cloud services can apply for a FedRAMP Rev5 Program Certification once they have a CR26 Certification Package and have met all requirements for FedRAMP Certification.
 
 !!! tip "You can confirm your eligibility with FedRAMP in advance!"
 
-    To avoid any possible confusion, FedRAMP recommends [contacting us using this form](ADDME) before investing any further in a FedRAMP Certification to ensure that your cloud service offering qualifies for this initiative.
+    To avoid any possible confusion, FedRAMP recommends [contacting us using this form](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459) before investing any further in a FedRAMP Certification to ensure that your cloud service offering qualifies for this initiative.
 
 | Date | Action |
 | -- | -- |
-| March 26, 2027 | Final day for submitting a full CR26-compliant application for FedRAMP Certification |
+| March 26, 2027 | Final day for submitting an application for FedRAMP Certification |
 
 !!! info "Already accepted?"
 
@@ -51,7 +51,7 @@ Ready Conversion does not require pre-application but [contacting FedRAMP using 
 
 ## Application Process
 
-FedRAMP expects all cloud services applying for a Program Certification under the Ready Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit a CR26-compliant application by March 26, 2027.
+FedRAMP expects all cloud services applying for a Program Certification under the Ready Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit an application by March 26, 2027.
 
 !!! tip "Applying for FedRAMP Certification"
 
@@ -61,7 +61,7 @@ FedRAMP expects all cloud services applying for a Program Certification under th
 
 Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
 
-The following quick references will help providers understand where to focus their effort in preparing a CR26-compliant application.
+The following quick references will help providers understand where to focus their effort in preparing an application.
 
 !!! warning "FedRAMP will be flexible in some cases depending on demonstrated progress and commitment."
 
