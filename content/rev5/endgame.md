@@ -6,6 +6,16 @@ Even with a year of advance warning, we anticipate that both agencies and cloud 
 
 The Endgame Certification initiative is intended to proactively address this problem by allowing the transfer of late-stage sponsored Agency Certifications over to FedRAMP to complete as a Program Certification; the agency can then complete its ATO aligned to agency priorities based on the materials in the FedRAMP Certification.
 
+---
+
+!!! note "Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!"
+
+    FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](https://github.com/FedRAMP/community/discussions/203) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+
+    We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
 ## Eligibility
 
 Your offering must meet **all** of the following criteria.

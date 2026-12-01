@@ -20,6 +20,13 @@ Some initiatives have pre-application and approval requirements. Please follow t
 
 ---
 
+!!! note "Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!"
+
+    FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](https://github.com/FedRAMP/community/discussions/203) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+
+    We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
 ## :lucide-unlink:{ .xl .middle .empty } **Lost Sponsor**
 
 If your offering lost its agency sponsor while listed as Agency Auth In Process, you may qualify for Lost Sponsor. You may also qualify if you completed a full FedRAMP assessment under an informal agreement with an agency to initiate sponsorship once the assessment was complete.

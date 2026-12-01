@@ -6,6 +6,16 @@ If your offering lost its agency sponsor or completed an assessment in anticipat
 
     Cohort 1 Lost Sponsor applicants should continue to the follow the most recent instructions received from FedRAMP. The rules below, including CR26 compliance/etc., **do not apply to Cohort 1.** Thank you for participating in the Lost Sponsor initiative, carry on!
 
+---
+
+!!! note "Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!"
+
+    FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](https://github.com/FedRAMP/community/discussions/203) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+
+    We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
 ## Eligibility
 
 Your offering must have met **at least one** of these conditions between January 2025 and December 2026:
