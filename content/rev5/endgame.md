@@ -20,11 +20,15 @@ The Endgame Certification initiative is intended to proactively address this pro
 
 Your offering must meet **all** of the following criteria.
 
-1. **Marketplace Status:** Your offering must formally hold Agency Auth in Process status on the FedRAMP Marketplace by **March 1, 2027**.
+1. **Marketplace Status:** Your offering must formally hold Agency Auth in Process status on the FedRAMP Marketplace OR FedRAMP has been notified by an agency that they are sponsoring you by **March 1, 2027**
 2. **Certification Package:** You must have a CR26 FedRAMP Rev5 Certification Package. If you completed your package under the legacy rules, you will need to update it to meet CR26 before applying for Program Certification.
 3. **Sponsor Letter:** Your agency sponsor must provide a letter indicating that the agency may be unable to complete Agency Certification before **April 26, 2027**. This provides a buffer window that enables you to apply for Endgame Certification early and avoid any possible deadline slip that might move the agency's work past June 11, 2027.
 
 FedRAMP will perform a Program Certification at the same Certification Class that the original agency sponsor intended, including Class B, C, or D.
+
+!!! tip "Rev5 uplifts in progress are new FedRAMP Certifications!"
+
+    If an agency is sponsoring an uplift from one FedRAMP Certification Class to a higher class, then the related FedRAMP Certification would be eligible for Endgame Certification.
 
 ## Application Timelines
 
