@@ -27,7 +27,7 @@ Your offering must have met **at least one** of these conditions between January
 - Your offering completed a FedRAMP Ready assessment with a Readiness Assessment Report (RAR).
 - Your offering achieved FedRAMP Ready status on the FedRAMP Marketplace.
 
-!!! warning "You **must** be able to demonstrate ageny use cases!"
+!!! warning "You **must** be able to demonstrate agency use cases!"
 
     Please review [MKT-IIP-AGU (Agency Use Cases)](https://www.fedramp.gov/2026/reference/marketplace-listing/#agency-use-cases) and prepare proof that your cloud service is eligible for a Program Certification. This requirement was not in place for legacy FedRAMP Ready because it is a result of recent changes to the statutory and regulatory environment.
 
