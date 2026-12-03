@@ -22,7 +22,7 @@ Ready Conversion gives providers that have completed FedRAMP Ready work a path t
 
 ## Eligibility
 
-Your offering must have met **at least one** of these conditions between January 2025 and December 2026.
+Your offering must have met **at least one** of these conditions between January 2025 and December 1, 2026.
 
 - Your offering completed a FedRAMP Ready assessment with a Readiness Assessment Report (RAR).
 - Your offering achieved FedRAMP Ready status on the FedRAMP Marketplace.
