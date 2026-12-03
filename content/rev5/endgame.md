@@ -42,8 +42,11 @@ FedRAMP will perform a Program Certification at the same Certification Class tha
 
 You must work with FedRAMP in advance to transfer the initial FedRAMP Certification Path from Agency Certification to Program Certification. This process may begin no earlier than March 1, 2027 and should be completed by April 26, 2027.
 
-- Use this form to begin the pre-application process (beginning March 1, 2027)
-- Stand by for FedRAMP to contact you and schedule a meeting to review your materials and discuss eligibility
+!!! warning "Pre-Application will not be available until March 1, 2027."
+
+- You will be expected to submit a form with a copy of your sponsor letter and probably other information including status and timeline
+- After submitting the form, you will stand by for FedRAMP to contact you and schedule a meeting to review your materials and discuss eligibility
+- FedRAMP will confirm if you are eligible or not and help you create a plan
 
 ## Application Process
 
