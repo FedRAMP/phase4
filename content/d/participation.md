@@ -3,27 +3,36 @@
 Participation in the 20x Class D Pilot will be restricted to maximize efficiency and decrease risk. Cloud services
 are eligible to apply for participation in the 20x Class D Pilot if they meet the following criteria:
 
-1. The cloud service offering applied for a FedRAMP 20x Class C Certification before **December 11, 2026.**
+1. The cloud service offering applied for a FedRAMP 20x Class C Certification before **January 7, 2027.**
 2. The FedRAMP 20x Class C application is complete and sufficient, addressing all applicable requirements with appropriate implementations.
 3. The FedRAMP 20x Class C application includes a broadly supportive independent verification and validation that is also complete and sufficient.
-4. Agree to implement all FedRAMP 20x Class D Pilot requirements with independent verification and validation by **May 7, 2027.**
+4. The provider agrees to implement all FedRAMP 20x Class D Pilot requirements with independent verification and validation by **May 7, 2027.**
 
-## Application
+!!! warning "FedRAMP will select up to 10 cloud service providers for participation."
 
-Eligible cloud service offerings will be able to apply to participate in the 20x Class D Pilot in the beginning of **January 2027.** Application
-will require a presentation to FedRAMP demonstrating the readiness and executive support necessary to complete a 20x Class D Certification in the time alloted.
+    Pilot participation will be limited to minimize the impact to FedRAMP's operations. Cloud service providers who are not selected for the pilot will be able to follow along and engage publicly.
 
-Interested and eligible providers should carefully review the entire application process and discuss it internally prior to applying.
+## What Participation Looks Like
 
-## Application Form
+Participation in a pilot is a heavy commitment and this commitment should not be made lightly. Participants should expect a high level of engagement with FedRAMP, agencies, and the community, including at least:
 
-FedRAMP will provide an application form in early December that will allow cloud service providers to sign up and prove eligibility. This form will require:
+- Initial draft implementations will be due in March, with final implementations due in early May
+- Independent assessment will be routine and cyclical, not a simple one-time gate at the end
+- Participants will meet with FedRAMP leadership multiple times to discuss progress
+- Participants will be expected to provide updates for Community Updates and participate in FedRAMP Community Special Events
+- Participants will work directly with current and potential agency customers, with FedRAMP's support, to demonstrate progress and assurance
+- Participants will be expected to present to a government-wide group of FedRAMP Agency Liaisons
+- And more!
 
-- Cloud service metadata including name, offering name, FedRAMP ID, etc.
-- Name, title, and contact information for primary point of contact
-- Email address for a distribution list managed by the cloud service provider for ongoing comms (we will not maintain lists of a bunch of email addresses to include on communications)
+## Initial Application
+
+Initial application is available to eligible cloud service offerings from December 8, 2026 through January 7, 2027. Application is a multi-stage process, beginning with Initial Application and moving to the Pilot Proposal once approved. Interested and eligible providers should carefully review the entire application process and discuss it internally prior to applying.
+
+Eligible cloud services should fill out the following form to apply for participation in the 20x Class D Pilot: [[CSPs] 20x Class D Cloud-Hosted Pilot Application](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=59816665341211).
 
 FedRAMP will review this information and contact you to schedule a Pilot Proposal.
+
+!!! warning "You need to fill out the form even if you notified the FedRAMP Director of your intent previously!"
 
 ## Pilot Proposals
 

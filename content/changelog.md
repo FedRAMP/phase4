@@ -4,6 +4,11 @@ This page contains a log of changes to this website since it has been published 
 
 An [RSS feed for this page is available here](feed_rss_updated.xml).
 
+## 2026-12-08 Updated 20x Class D Pilot Page
+
+Updated the [20x Class D Pilot Page](d/index.md) with additional information about the 20x Class D Pilot, including participation and
+application instructions.
+
 ## 2026-12-01 Initial launch
 
 This page was formally published for initial launch on December 1, 2026. This changelog will track all changes made to the site
