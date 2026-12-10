@@ -2,25 +2,29 @@
 
 !!! info "The Agency Cloud Authorization Management Framework Pilot is an internal government initiative."
 
-!!! bug "FedRAMP is still finalizing information and rules for the FedRAMP Cloud Authorization Management Framework and the objectives for the Agency Use Pilot."
+    The public may follow along with this initiative but it is targeted entirely at agency partners.
 
-    Target date for publishing more information is Thursday, December 10, 2026. Please monitor this site's [changelog](../changelog.md) for updates.
+The [FedRAMP Authorization Act](https://www.fedramp.gov/2026/authority/law/) established FedRAMP to provide a
+_"standardized, reusable approach to security assessment and authorization for cloud computing products and services that process unclassified information used by agencies."_
+It directs FedRAMP to develop and publish templates, best practices, technical assistance, and other materials to support the authorization of cloud computing
+products and services consistent with standards and guidelines established by NIST and relevant statutes.
 
-<!--
+The FedRAMP Cloud Authorization Management Framework supplies modern guidance for agency assessment and authorization of cloud services that are within the [scope of FedRAMP](https://www.fedramp.gov/2026/scope/).
+This framework supplements the NIST Risk Management Framework by indicating specific actions agencies can take while building agency information systems that use external cloud services to process federal information.
 
----
+## Piloting Before Release
 
-## :lucide-scroll:{ .xl .middle .empty } **Background**
+FedRAMP is built on a tradition of piloting new guidance and methods to ensure they are responsive to stakeholder needs based on real-world feedback. The FedRAMP Cloud Authorization Management Framework Pilot
+will run from January 2027 through June 2027 to allow FedRAMP to work directly with a small set of agencies as they actively apply the Risk Management Framework to the deployment of new agency information systems
+that use external cloud services. FedRAMP will provide additional administrative support, gather feedback, and ensure that materials are clear and usable by all stakeholders.
 
-FedRAMP 20x Certifications were initially developed for historical Low then Moderate equivalent FedRAMP Certifications, but the push into Class D begins now.
-
-Learn more at [Background](background.md){ data-preview }
+This pilot is a part of FedRAMP 20x Phase 4. This section of the website will remain the source of truth for latest information about the Agency Use Pilot, aka the FedRAMP Cloud Authorization Management Framework Pilot.
 
 ---
 
 ## :lucide-calendar-clock:{ .xl .middle .empty } **Schedule**
 
-The 20x Class D Pilot officially begins in January 2027 with the expectation that interested cloud services apply in early January, develop a draft pilot package by late March, and submit a final package by the end of May.
+The Agency Use Pilot begins in January 2027 for agencies looking to use FedRAMP Certified Rev5 or 20x cloud services.
 
 Learn more at [Schedule](schedule.md){ data-preview }
 
@@ -28,9 +32,17 @@ Learn more at [Schedule](schedule.md){ data-preview }
 
 ## :lucide-user-round-group:{ .xl .middle .empty } **Participation**
 
-Formal participation in the pilot is limited to companies that have applied for a FedRAMP 20x Class C Certification and present a successful pilot proposal to FedRAMP. Cloud services can always follow along with the Class D Pilot activities in public even if they don't make it into the formal pilot!
+Any agency planning to ATO a FedRAMP Certified cloud service between January and May 2027 should seriously consider participating in the new Cloud Authorization Management Framework Pilot.
 
 Learn more at [Participation](participation.md){ data-preview }
+
+---
+
+## :lucide-cloud-sync:{ .xl .middle .empty } **Rotational Training**
+
+FedRAMP is also offering a reimbursable rotational assignment (or detail) program to receive agency staff for training and additional support during the pilot.
+
+Learn more at [Rotational Training](rotations.md){ data-preview }
 
 ---
 
@@ -42,21 +54,11 @@ Learn more at [Who's In](who.md){ data-preview }
 
 ---
 
-## :lucide-ruler:{ .xl .middle .empty } **Rules**
+## :lucide-scan-text:{ .xl .middle .empty } **FedRAMP CAMF**
 
-The 20x Class D Cloud-Hosted Rules build on the existing 20x Class C rules. The rules are primarily available in a machine-readable format with a human-readable version showing the differences generated for this web page.
+The FedRAMP Cloud Authorization Management Framework (CAMF) supplies the process for agency use of cloud services in alignment with the NIST Risk Management Framework.
 
-Learn more at [Rules](rules.md){ data-preview }
-
----
-
-## :lucide-message-circle-question-mark:{ .xl .middle .empty } **Related RFCs**
-
-FedRAMP has published draft guidance related to the pilot to the public to receive feedback and comments via its official Request For Comment (RFC) process.
-
-Learn more at [Related RFCs](rfcs.md){ data-preview }
+Learn more at [FedRAMP Cloud Authorization Management Framework](framework/index.md){ data-preview }
 
 ---
 
-
--->

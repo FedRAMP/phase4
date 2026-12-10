@@ -4,6 +4,10 @@ This page contains a log of changes to this website since it has been published 
 
 An [RSS feed for this page is available here](feed_rss_updated.xml).
 
+## 2026-12-10 Added initial Cloud Authorization Management Framework content
+
+The [Agency Use Pilot](use/index.md) page has been populated with initial information about the Cloud Authorization Management Framework and the related pilot.
+
 ## 2026-12-08 Updated 20x Class D Pilot Page
 
 Updated the [20x Class D Pilot Page](d/index.md) with additional information about the 20x Class D Pilot, including participation and

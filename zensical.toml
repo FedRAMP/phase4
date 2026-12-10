@@ -30,11 +30,15 @@ nav = [
   ] },
   { "Agency Cloud Use Pilot" = [
     "use/index.md",
-#    { "Background" = "use/background.md" },
-#    { "Schedule" = "use/schedule.md" },
-#    { "Participation" = "use/participation.md" },
-#    { "Who's In" = "use/who.md" },
-#    { "Documentation" = "d/docs.md" },
+    { "Schedule" = "use/schedule.md" },
+    { "Participation" = "use/participation.md" },
+    { "Rotational Training" = "use/rotations.md" },
+    { "Who's In" = "use/who.md" },
+    { "FedRAMP Cloud Authorization Management Framework" = [
+      "use/framework/index.md",
+      {"PDF Version" = "use/framework/pdf.md"},
+      {"Supplemental Materials" = "use/framework/supplemental.md"}
+      ]},
   ] },
   { "A-130 Class G Pilot" = [
     "g/index.md",
@@ -167,6 +171,17 @@ emoji_index = "zensical.extensions.emoji.twemoji"
 emoji_generator = "zensical.extensions.emoji.to_svg"
 
 [project.plugins.tags]
+
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+markdown_description = """
+FedRAMP 20x Phase 4 covers the Class D pilot, self-hosted rules, Rev5 program closeout, the Agency Cloud Use Pilot, and the A-130 Class G Pilot. The pages below describe each initiative, including schedules and participation criteria where available.
+
+Read the [full text of all pages](https://www.fedramp.gov/20x/phase4/llms-full.txt) in one file.
+"""
+
+[project.plugins.llmstxt.sections]
+Pages = ["*.md", "**/*.md"]
 
 [project.plugins.social]
 enabled = true
