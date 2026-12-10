@@ -30,11 +30,15 @@ nav = [
   ] },
   { "Agency Cloud Use Pilot" = [
     "use/index.md",
-#    { "Background" = "use/background.md" },
-#    { "Schedule" = "use/schedule.md" },
-#    { "Participation" = "use/participation.md" },
-#    { "Who's In" = "use/who.md" },
-#    { "Documentation" = "d/docs.md" },
+    { "Schedule" = "use/schedule.md" },
+    { "Participation" = "use/participation.md" },
+    { "Rotational Training" = "use/rotations.md" },
+    { "Who's In" = "use/who.md" },
+    { "FedRAMP Cloud Authorization Management Framework" = [
+      "use/framework/index.md",
+      {"PDF Version" = "use/framework/pdf.md"},
+      {"Supplemental Materials" = "use/framework/supplemental.md"}
+      ]},
   ] },
   { "A-130 Class G Pilot" = [
     "g/index.md",
