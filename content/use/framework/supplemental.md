@@ -13,6 +13,6 @@
 | Materials | Purpose |
 | -- | -- |
 |  Modular Information Security Program & Information Security Continuous Monitoring Program policy templates | Enables agencies to easily integrate the FedRAMP Cloud Authorization Management Framework into official agency procedures.|
-| Cloud Service Authorizations Templates | Reusable template to document the review and decisions for use a cloud service to prove that relevant policies have been followed, including human-readable and machine-readable versions. |
+| Cloud Service Authorizations Templates | Reusable template to document the review and decisions for using a cloud service to prove that relevant policies have been followed, including human-readable and machine-readable versions. |
 | FedRAMP Cloud Default Customer Responsibility Workbook | Helps agencies select and tailor controls for federal information systems that use cloud services. |
 | Cloud Security Capabilities Worksheet (Prototype) | Helps agencies select, tailor, and assess the security capabilities of cloud services to ensure they are commensurate with the protection needed by the agency.
