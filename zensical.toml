@@ -168,6 +168,17 @@ emoji_generator = "zensical.extensions.emoji.to_svg"
 
 [project.plugins.tags]
 
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+markdown_description = """
+FedRAMP 20x Phase 4 covers the Class D pilot, self-hosted rules, Rev5 program closeout, the Agency Cloud Use Pilot, and the A-130 Class G Pilot. The pages below describe each initiative, including schedules and participation criteria where available.
+
+Read the [full text of all pages](https://www.fedramp.gov/20x/phase4/llms-full.txt) in one file.
+"""
+
+[project.plugins.llmstxt.sections]
+Pages = ["*.md", "**/*.md"]
+
 [project.plugins.social]
 enabled = true
 cards_layout = "fedramp"
