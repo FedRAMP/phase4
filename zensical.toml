@@ -50,7 +50,6 @@ nav = [
     "g/rules.md",
     "g/rfcs.md",
   ] },
-  { "--> return to FedRAMP.gov" = "/" },
 ]
 
 site_name = "FedRAMP 20x Phase 4"
