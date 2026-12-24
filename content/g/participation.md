@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot Participation"
+description: "Check which shared cloud services qualify for the A-130 Class G pilot and how federal agencies can join with or without a Marketplace listing."
+---
+
 # A-130 Class G Pilot Participation
 
 The pilot is open to federal agencies that operate eligible shared cloud services for other agencies. Agency providers with an existing FedRAMP Marketplace listing and those seeking their first listing can both participate.

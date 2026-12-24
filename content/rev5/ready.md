@@ -1,3 +1,8 @@
+---
+title: "Rev5 Ready Conversion (Cohort 2)"
+description: "Commercial CSPs can use prior FedRAMP Ready work to apply for Rev5 Class B or C during closeout. Check Ready Conversion Cohort 2 criteria and deadlines."
+---
+
 # Ready Conversion (Cohort 2)
 
 Ready Conversion gives providers that have completed FedRAMP Ready work a path to apply for Rev5 Program Certification.

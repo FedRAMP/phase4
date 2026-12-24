@@ -1,3 +1,8 @@
+---
+title: "Rev5 Endgame Certification"
+description: "Rev5 Endgame Certification lets eligible commercial CSPs transfer a late-stage agency review to FedRAMP during closeout. Check sponsor letter requirements."
+---
+
 # Endgame Certification
 
 FedRAMP will close the FedRAMP Rev5 Certification pipeline entirely on June 11, 2027 with the intent of completing all outstanding reviews by the end of July 2027. All technical review staff will be realigned to focus entirely on FedRAMP 20x at that time - FedRAMP is not able to maintain two separate review teams running entirely differently processes concurrently past July 2027 because our contract agreement for Rev5 support staff will have ended.

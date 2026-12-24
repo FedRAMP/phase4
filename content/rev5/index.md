@@ -1,3 +1,8 @@
+---
+title: "Rev5 Program Closeout"
+description: "Compare eligibility and application deadlines for the four Rev5 Program Closeout initiatives available to commercial CSPs before the June 2027 cutoff."
+---
+
 # Rev5 Program Closeout
 
 !!! danger "FedRAMP will close the pipeline for new Rev5 Certifications on **June 11, 2027**."

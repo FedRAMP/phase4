@@ -1,3 +1,8 @@
+---
+title: "Agency Cloud Use Pilot (CAMF)"
+description: "Federal agencies can pilot the FedRAMP Cloud Authorization Management Framework (CAMF) when adopting 20x or Rev5 Certified cloud services."
+---
+
 # Agency Cloud Authorization Management Framework Pilot
 
 !!! info "The Agency Cloud Authorization Management Framework Pilot is an internal government initiative."

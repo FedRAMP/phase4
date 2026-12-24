@@ -1,3 +1,8 @@
+---
+title: "Phase 4 Overview and Initiatives"
+description: "Explore FedRAMP 20x Phase 4 pilots and rules in development for commercial CSPs and federal agencies, plus the four Rev5 closeout initiatives."
+---
+
 # The latest on FedRAMP 20x Phase 4
 
 FedRAMP 20x Phase 4 is a 9-month pilot and development phase intended to transition all new commercial FedRAMP Certifications to FedRAMP 20x. It began on **October 1, 2026 (FY27 Q1)** and will run through **June 30, 2027 (FY27 Q3)**.

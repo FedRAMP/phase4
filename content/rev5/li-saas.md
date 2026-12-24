@@ -1,3 +1,8 @@
+---
+title: "Rev5 Li-SaaS Conversion"
+description: "Check the Rev5 closeout criteria, assessment options and application deadline for commercial CSPs converting a Li-SaaS certification to Class B or C."
+---
+
 # Li-SaaS Conversion
 
 Cloud service offerings with a historical FedRAMP Rev5 Li-SaaS Certification have been combined into the FedRAMP Class B Certification category pending a transition to the full FedRAMP Class B rules. FedRAMP will separately announce timelines for the retirement of Li-SaaS and a mandatory transition to full FedRAMP Class B Certification.

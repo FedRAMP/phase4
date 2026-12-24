@@ -1,3 +1,8 @@
+---
+title: "20x Self-Hosted and Hybrid-Hosted Rules Schedule"
+description: "Commercial CSPs can check the tentative 2027 schedule for public comment and industry input on draft 20x self-hosted and hybrid-hosted rules."
+---
+
 # Self-Hosted Industry Engagement Schedule
 
 !!! warning "All dates are subject to change due to unanticipated events!"

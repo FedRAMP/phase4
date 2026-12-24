@@ -1,3 +1,8 @@
+---
+title: "20x Class D Pilot Schedule"
+description: "Commercial CSPs can check tentative 20x Class D pilot dates for applications, proposals, draft and final packages, and demonstrations to agencies."
+---
+
 # 20x Class D Pilot Schedule
 
 !!! warning "All dates are subject to change due to unanticipated events!"

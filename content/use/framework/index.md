@@ -1,3 +1,8 @@
+---
+title: "Cloud Authorization Management Framework (CAMF) Pilot Edition"
+description: "Federal agencies can use this CAMF pilot edition to assess, authorize and monitor cloud services within the NIST Risk Management Framework."
+---
+
 # FedRAMP Cloud Authorization Management Framework (2026 Pilot Edition)
 
 | Version | CR27.v01 |

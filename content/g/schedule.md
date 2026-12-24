@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot Schedule"
+description: "Federal agencies can check the A-130 Class G pilot schedule for preparing and submitting certification packages for shared cloud services."
+---
+
 # A-130 Class G Pilot Schedule
 
 The A-130 Class G Pilot is operating under an informal schedule to maximize participation and convenience for agencies that wish to participate. This pilot will run throughout FedRAMP 20x Phase 4, which began in FY27 Q1 and will end in FY27 Q3.

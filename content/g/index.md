@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot for Agency-Provided Offerings"
+description: "Explore the A-130 Class G pilot for federal agencies that offer shared cloud services to other agencies, including eligibility and the offline guide."
+---
+
 # The A-130 Class G Pilot
 
 !!! info "The A-130 Class G Pilot is an internal government initiative."
@@ -12,7 +17,7 @@ Agency providers with existing Marketplace listings and agency providers seeking
 
 This document contains a full overview of the A-130 Class G Pilot, including the full Agency-Provided Offerings ruleset, for offline reference by agencies. Agencies should rely on the information on this web page for the latest updates but may use this PDF as needed with stakeholders that expect offline documents.
 
-Download the [A-130 Class G Pilot (Agency-Provided Offerings).pdf](A-130%20Class%20G%20Pilot%20%28Agency-Provided%20Offerings%29.pdf){ download }
+Download the [A-130 Class G Pilot guide for agency-provided offerings (PDF)](a-130-class-g-pilot-agency-provided-offerings.pdf){ download }
 
 ---
 

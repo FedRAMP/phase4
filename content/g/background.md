@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot Background"
+description: "Learn how the A-130 Class G pilot builds on authorizations federal agencies already hold and records each shared service’s impact level separately."
+---
+
 # Background on the A-130 Class G Pilot
 
 When a federal agency operates a cloud service for other agencies, it already has an authorizing official responsible for accepting the risks of operating that service. OMB Circular A-130 and the Federal Information Processing Standards and NIST publications that support it govern how the agency secures, assesses, authorizes, and monitors the system. Offering the service to other agencies also brings it within the scope of FedRAMP under OMB Memorandum M-24-15.

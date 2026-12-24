@@ -1,3 +1,8 @@
+---
+title: "Agency Cloud Use Pilot Participation (CAMF)"
+description: "Federal agencies can review CAMF pilot participation criteria, including sponsor approval, staffing, service selection and how to apply."
+---
+
 # Cloud Authorization Management Framework Pilot Participation
 
 The Cloud Authorization Management Framework (CAMF) Pilot is open to any federal agency that is preparing to use a FedRAMP Certified cloud service in an agency information system. FedRAMP will provide a flexible

@@ -1,3 +1,8 @@
+---
+title: "CAMF Pilot Supplemental Materials"
+description: "Review the proposed CAMF pilot templates, workbook and worksheet for federal agencies. FedRAMP is still reviewing these supplemental materials."
+---
+
 # Cloud Authorization Management Framework Supplemental Materials
 
 !!! bug "Supplementary materials are not yet available!"

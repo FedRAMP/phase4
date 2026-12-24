@@ -1,3 +1,8 @@
+---
+title: "20x Class D (High) Cloud-Hosted Pilot"
+description: "The FedRAMP 20x Class D pilot tests how commercial CSPs can build on Class C to provide continuous assurance for High impact cloud services."
+---
+
 # The 20x Class D Cloud-Hosted Pilot
 
 !!! info "The 20x Class D Cloud-Hosted Pilot is an industry-facing initiative."
@@ -32,7 +37,7 @@ Learn more at [Who's In](who.md){ data-preview }
 
 ## :lucide-ruler:{ .xl .middle .empty } **Rules**
 
-The 20x Class D Cloud-Hosted Rules build on the existing 20x Class C rules. The rules are primarily available in a machine-readable format with a human-readable version showing the differences generated for this web page.
+The 20x Class D Cloud-Hosted Pilot builds on the existing 20x Class C rules. FedRAMP is still developing the Class D pilot rules and will publish them in a machine-readable format once finalized.
 
 Learn more at [Rules](rules.md){ data-preview }
 

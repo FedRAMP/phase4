@@ -1,3 +1,8 @@
+---
+title: "20x Self-Hosted and Hybrid-Hosted Rules Development"
+description: "FedRAMP is developing 20x rules for commercial CSPs that operate some or all of the physical infrastructure for self-hosted or hybrid-hosted services."
+---
+
 # 20x Self/Hybrid-Hosted Rules Development
 
 !!! info "20x Self/Hybrid-Hosted Rules Development is an industry-facing initiative."

@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot Participants"
+description: "Find federal agencies that have confirmed participation in the A-130 Class G pilot and follow Marketplace links to their shared cloud services."
+---
+
 # Agency Class G Pilot Participants
 
 This page shows the agency-provided offerings that have confirmed their participation in the Class G Pilot.
@@ -12,8 +17,32 @@ If you are the system owner of an eligible offering, email the FedRAMP Director 
   }
 </style>
 
-| Logo | Agency | Offering |
-| -- | -- | -- |
-| ![USDA Logo](https://www.fedramp.gov/assets/img/logos/CSP_logos/USDA%20Logo.png){ width=150 } | [U.S. Department of Agriculture](https://usda.gov) | [Connect.gov](https://www.fedramp.gov/marketplace/products/FR2419559532/) |
-| ![Cloud.gov logo](https://www.fedramp.gov/assets/img/logos/CSP_logos/Cloud.gov%20Logo.png){ width=150 } | [U.S. General Services Administration](https://www.gsa.gov/) | [Cloud.gov](https://www.fedramp.gov/marketplace/products/F1607067912/) |
-| ![Login.gov logo](https://www.fedramp.gov/assets/img/logos/CSP_logos/Login.gov%20Logo.png){ width=150 } | [U.S. General Services Administration](https://www.gsa.gov/) | [Login.gov](https://www.fedramp.gov/marketplace/products/FR1829538820/) |
+<!-- The column group keeps this table in HTML when Zensical exports Markdown.
+     Converting it to a Markdown table would decode %20 in the logo URLs. -->
+<table>
+  <colgroup>
+    <col style="width: 150px">
+    <col>
+    <col>
+  </colgroup>
+  <thead>
+    <tr><th scope="col">Logo</th><th scope="col">Agency</th><th scope="col">Offering</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="https://www.fedramp.gov/assets/img/logos/CSP_logos/USDA%20Logo.png" width="150" alt="USDA logo"></td>
+      <td><a href="https://usda.gov">U.S. Department of Agriculture</a></td>
+      <td><a href="https://www.fedramp.gov/marketplace/products/FR2419559532/">Connect.gov</a></td>
+    </tr>
+    <tr>
+      <td><img src="https://www.fedramp.gov/assets/img/logos/CSP_logos/Cloud.gov%20Logo.png" width="150" alt="Cloud.gov logo"></td>
+      <td><a href="https://www.gsa.gov/">U.S. General Services Administration</a></td>
+      <td><a href="https://www.fedramp.gov/marketplace/products/F1607067912/">Cloud.gov</a></td>
+    </tr>
+    <tr>
+      <td><img src="https://www.fedramp.gov/assets/img/logos/CSP_logos/Login.gov%20Logo.png" width="150" alt="Login.gov logo"></td>
+      <td><a href="https://www.gsa.gov/">U.S. General Services Administration</a></td>
+      <td><a href="https://www.fedramp.gov/marketplace/products/FR1829538820/">Login.gov</a></td>
+    </tr>
+  </tbody>
+</table>

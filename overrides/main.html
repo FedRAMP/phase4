@@ -1,1 +1,18 @@
 {% extends "base.html" %}
+
+{# Shorten labels only in the sidebar. Zensical uses navigation titles in llms.txt. #}
+{% macro sidebar_items(items, result) %}
+  {% for item in items %}
+    {% set children = namespace(items=[]) %}
+    {% if item.children %}{{ sidebar_items(item.children, children) }}{% endif %}
+    {% set label = config.extra.nav_labels[item.url | trim("/") | split("/") | last] if item.url %}
+    {% set result.items = result.items + [dict(item, title=label or item.title, children=children.items)] %}
+  {% endfor %}
+{% endmacro %}
+
+{% block site_nav %}
+  {% set sidebar = namespace(items=[]) %}
+  {{ sidebar_items(nav.items, sidebar) }}
+  {% set nav = dict(nav, items=sidebar.items) %}
+  {{ super() }}
+{% endblock %}

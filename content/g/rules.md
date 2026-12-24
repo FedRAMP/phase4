@@ -1,3 +1,8 @@
+---
+title: "A-130 Class G Pilot Rules for Agency-Provided Offerings"
+description: "Review the A-130 Class G pilot rules for federal agencies that provide shared cloud services, including authorization and public reporting duties."
+---
+
 # Agency-Provided Offerings Rules
 
 

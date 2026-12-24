@@ -1,3 +1,8 @@
+---
+title: "20x Class D Pilot Participation"
+description: "Find out which commercial CSPs can apply for the 20x Class D pilot, how to prepare a proposal and what FedRAMP expects from participants."
+---
+
 # 20x Class D Pilot Participation
 
 Participation in the 20x Class D Pilot will be restricted to maximize efficiency and decrease risk. Cloud services

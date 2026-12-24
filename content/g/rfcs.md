@@ -1,4 +1,9 @@
-# Phase 4 Requests for Comment and Notices
+---
+title: "A-130 Class G Pilot RFCs and Notices"
+description: "Read the Offerings By Government proposal, the FedRAMP Board’s recommendations and the A-130 Class G pilot announcement for federal agencies."
+---
+
+# A-130 Class G Pilot RFCs and Notices {#phase-4-requests-for-comment-and-notices}
 
 FedRAMP publishes formal Requests for Comment (RFCs) during the development of new guidance and strategies. These RFCs include FedRAMP's initial proposals for these updates but are never considered official or finalized guidance. FedRAMP is responsive to public comment and often changes the final outcome significantly based on public comment.
 

@@ -1,3 +1,8 @@
+---
+title: "20x Class D Pilot Participants"
+description: "FedRAMP plans to announce 20x Class D pilot participants in January 2027. See how commercial CSPs move from an initial application to a proposal."
+---
+
 # 20x Class D Pilot Participants
 
 !!! info "Final participants will be selected and announced in early January 2027."

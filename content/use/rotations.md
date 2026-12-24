@@ -1,3 +1,8 @@
+---
+title: "CAMF Pilot Rotational Training"
+description: "Federal agencies can propose a reimbursable detail to FedRAMP during the CAMF pilot. Review preferred experience, schedules and application steps."
+---
+
 # FedRAMP Rotational Training Program
 
 FedRAMP has recently completed its first rotational training engagement and is working on expanding this

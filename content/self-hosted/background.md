@@ -1,4 +1,9 @@
-# 20x Self/Hybrid-Hosted Rules Development
+---
+title: "Background on 20x Self-Hosted and Hybrid-Hosted Rules"
+description: "See why FedRAMP is considering existing datacenter certifications as it develops 20x self-hosted and hybrid-hosted rules for commercial CSPs."
+---
+
+# Background on 20x Self-Hosted and Hybrid-Hosted Rules {#20x-selfhybrid-hosted-rules-development}
 
 To enable maximum speed and widest adoption, FedRAMP 20x Phase 1-3 focused exclusively on developing an updated path for cloud services that were hosted on infrastructure or platforms that were already FedRAMP Rev5 Certified. This provided a path for the majority of cloud services, but de-prioritized a path for the rare services that operate their own physical infrastructure.
 

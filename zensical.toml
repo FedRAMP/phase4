@@ -2,58 +2,59 @@
 nav = [
   { "Overview" = [
     "index.md",
-    { "Changelog" = "changelog.md" },
+    "changelog.md",
+    "sources.md",
+    { "llms.txt" = "llms.txt" },
+    { "llms-full.txt" = "llms-full.txt" },
   ] },
   { "20x Class D Pilot" = [
     "d/index.md",
-    { "Schedule" = "d/schedule.md" },
-    { "Participation" = "d/participation.md" },
-    { "Who's In" = "d/who.md" },
-    { "Rules" = "d/rules.md" },
-    { "Related RFCs" = "d/rfcs.md" },
-
+    "d/schedule.md",
+    "d/participation.md",
+    "d/who.md",
+    "d/rules.md",
+    "d/rfcs.md",
   ] },
   { "20x Self-Hosted Rules" = [
     "self-hosted/index.md",
-    { "Background" = "self-hosted/background.md" },
-    { "Schedule" = "self-hosted/schedule.md" },
-    { "Participation" = "self-hosted/participation.md" },
-    { "Related RFCs" = "self-hosted/rfcs.md" },
-
+    "self-hosted/background.md",
+    "self-hosted/schedule.md",
+    "self-hosted/participation.md",
+    "self-hosted/rfcs.md",
   ] },
   { "Rev5 Program Closeout" = [
     "rev5/index.md",
-    { "Lost Sponsor" = "rev5/lost-sponsor.md" },
-    { "Ready Conversion" = "rev5/ready.md" },
-    { "Li-SaaS Conversion" = "rev5/li-saas.md" },
-    { "Endgame Certification" = "rev5/endgame.md" },
+    "rev5/lost-sponsor.md",
+    "rev5/ready.md",
+    "rev5/li-saas.md",
+    "rev5/endgame.md",
   ] },
   { "Agency Cloud Use Pilot" = [
     "use/index.md",
-    { "Schedule" = "use/schedule.md" },
-    { "Participation" = "use/participation.md" },
-    { "Rotational Training" = "use/rotations.md" },
-    { "Who's In" = "use/who.md" },
+    "use/schedule.md",
+    "use/participation.md",
+    "use/rotations.md",
+    "use/who.md",
     { "FedRAMP Cloud Authorization Management Framework" = [
       "use/framework/index.md",
-      {"PDF Version" = "use/framework/pdf.md"},
-      {"Supplemental Materials" = "use/framework/supplemental.md"}
-      ]},
+      "use/framework/pdf.md",
+      "use/framework/supplemental.md"
+    ] },
   ] },
   { "A-130 Class G Pilot" = [
     "g/index.md",
-    { "Background" = "g/background.md" },
-    { "Schedule" = "g/schedule.md" },
-    { "Participation" = "g/participation.md" },
-    { "Who's In" = "g/who.md" },
-    { "Rules" = "g/rules.md" },
-    { "Related RFCs" = "g/rfcs.md" },
+    "g/background.md",
+    "g/schedule.md",
+    "g/participation.md",
+    "g/who.md",
+    "g/rules.md",
+    "g/rfcs.md",
   ] },
   { "--> return to FedRAMP.gov" = "/" },
 ]
 
 site_name = "FedRAMP 20x Phase 4"
-site_description = "Details and information about FedRAMP 20x Phase 4."
+site_description = "FedRAMP 20x Phase 4 (2026–2027) covers Class D (High), Agency Cloud Use (CAMF) and A-130 Class G pilots, self-hosted and hybrid-hosted rules, and Rev5 closeout."
 site_author = "pete@fedramp.gov"
 docs_dir = "content/"
 site_dir = "html/"
@@ -67,6 +68,24 @@ extra_javascript = ["https://www.fedramp.gov/javascripts/dap.js"]
 [project.extra]
 homepage = "/20x/phase4"
 
+# Explicit page labels in nav would also replace the titles in llms.txt.
+# The sidebar looks up these short labels by the last segment of the page URL.
+[project.extra.nav_labels]
+changelog = "Changelog"
+sources = "Sources & Agent Info"
+schedule = "Schedule"
+participation = "Participation"
+who = "Who's In"
+rules = "Rules"
+rfcs = "Related RFCs"
+background = "Background"
+lost-sponsor = "Lost Sponsor"
+ready = "Ready Conversion"
+li-saas = "Li-SaaS Conversion"
+endgame = "Endgame Certification"
+rotations = "Rotational Training"
+pdf = "PDF Version"
+supplemental = "Supplemental Materials"
 
 [project.extra.analytics]
 provider = "google"
@@ -175,13 +194,60 @@ emoji_generator = "zensical.extensions.emoji.to_svg"
 [project.plugins.llmstxt]
 full_output = "llms-full.txt"
 markdown_description = """
-FedRAMP 20x Phase 4 covers the Class D pilot, self-hosted rules, Rev5 program closeout, the Agency Cloud Use Pilot, and the A-130 Class G Pilot. The pages below describe each initiative, including schedules and participation criteria where available.
+For commercial cloud service providers, see the 2027 Class D pilot, rules in development for self-hosted and hybrid-hosted services, and Rev5 Program Closeout. The Agency Cloud Use (CAMF) and A-130 Class G pilots are government-only.
 
-Read the [full text of all pages](https://www.fedramp.gov/20x/phase4/llms-full.txt) in one file.
+FedRAMP expects to formalize most new pilot rules in CR27, starting with CR27.v01. For currently binding CR26 requirements, use the [Consolidated Rules for 2026 source guide](https://www.fedramp.gov/2026/sources/).
+
+Read the Phase 4 sources guide for agents in [Markdown](https://www.fedramp.gov/20x/phase4/sources/index.md) or [HTML](https://www.fedramp.gov/20x/phase4/sources/), or [search all Phase 4 pages in one file](https://www.fedramp.gov/20x/phase4/llms-full.txt).
 """
 
 [project.plugins.llmstxt.sections]
-Pages = ["*.md", "**/*.md"]
+"Overview & Updates" = [
+  { "index.md" = "Phase 4 dates and the five initiatives for providers and agencies." },
+  { "changelog.md" = "Dated site updates and the changelog RSS feed." },
+  { "sources.md" = "How to cite published Markdown and distinguish pilot guidance from binding CR26 rules." },
+]
+"20x Class D (High) Cloud-Hosted Pilot" = [
+  { "d/index.md" = "How the pilot tests continuous assurance for High impact cloud services." },
+  { "d/schedule.md" = "Tentative dates for proposals, package reviews and demonstrations." },
+  { "d/participation.md" = "Class C application criteria, commitments and how to present a pilot proposal." },
+  { "d/who.md" = "How FedRAMP selects participants and when to expect the list." },
+  { "d/rules.md" = "Rules are pending. See NTC-0023 for anticipated changes." },
+  { "d/rfcs.md" = "Proposals and notices on development tracks and Class D requirements." },
+]
+"20x Self-Hosted & Hybrid-Hosted Rules" = [
+  { "self-hosted/index.md" = "How FedRAMP is developing criteria for services that operate their own infrastructure." },
+  { "self-hosted/background.md" = "Why FedRAMP is exploring reuse of existing datacenter certifications." },
+  { "self-hosted/schedule.md" = "Planned comment periods, industry discussions and CR27 milestones." },
+  { "self-hosted/participation.md" = "How providers and assessors can contribute through public comments." },
+  { "self-hosted/rfcs.md" = "The proposed development tracks and the FedRAMP Board’s recommendations." },
+]
+"Rev5 Program Closeout" = [
+  { "rev5/index.md" = "Compare four eligibility paths and deadlines for new Rev5 applications." },
+  { "rev5/lost-sponsor.md" = "Cohort 2 eligibility, pre-application and proof of lost or planned sponsorship." },
+  { "rev5/ready.md" = "How Cohort 2 applicants can use FedRAMP Ready work to pursue Class B or C." },
+  { "rev5/li-saas.md" = "Class B or C conversion criteria and assessment options for Li-SaaS providers." },
+  { "rev5/endgame.md" = "When a provider can transfer a late-stage agency review to FedRAMP." },
+]
+"Agency Cloud Use / CAMF Pilot (Government-Only)" = [
+  { "use/index.md" = "How agencies can test CAMF when adopting 20x or Rev5 cloud services." },
+  { "use/schedule.md" = "Planned dates for agency preparation, authorization support and feedback." },
+  { "use/participation.md" = "Sponsorship, staffing, service selection and application steps for agencies." },
+  { "use/rotations.md" = "Experience, time commitments and how to request a reimbursable detail." },
+  { "use/who.md" = "The list of participating agencies is pending until January 2027." },
+  { "use/framework/index.md" = "The pilot edition of CAMF, including authorization steps and shared responsibilities." },
+  { "use/framework/supplemental.md" = "Proposed templates and worksheets still under review." },
+  { "use/framework/pdf.md" = "Download the pilot PDF and check its version and expiration date." },
+]
+"A-130 Class G Pilot (Government-Only)" = [
+  { "g/index.md" = "Pilot overview and offline guide for agencies providing shared cloud services." },
+  { "g/background.md" = "How Class G uses an agency’s existing authorization and records impact levels." },
+  { "g/schedule.md" = "Dates for developing and submitting Class G certification packages." },
+  { "g/participation.md" = "Eligibility criteria and how system owners can contact FedRAMP to join." },
+  { "g/who.md" = "Confirmed agency providers and links to their Marketplace offerings." },
+  { "g/rules.md" = "Agency-Provided Offerings rules for the Class G pilot." },
+  { "g/rfcs.md" = "The Offerings By Government proposal, its outcome and the pilot announcement." },
+]
 
 [project.plugins.social]
 enabled = true
@@ -198,4 +264,5 @@ enabled = true
 feed_title = "FedRAMP 20x Phase 4 Changelog"
 match_path = "^changelog\\.md$"
 length = 1
-abstract_chars_count = 4096
+# A length limit makes Zensical substitute the meta description for the changelog.
+abstract_chars_count = -1

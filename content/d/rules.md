@@ -1,3 +1,8 @@
+---
+title: "20x Class D Pilot Rules"
+description: "FedRAMP is still developing 20x Class D pilot rules. Commercial CSPs can review the anticipated requirements in Public Notice NTC-0023."
+---
+
 # 20x Class D Pilot Rules
 
 !!! bug "The Class D Pilot rules have not been finalized yet!"

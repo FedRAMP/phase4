@@ -1,3 +1,8 @@
+---
+title: "Rev5 Lost Sponsor (Cohort 2)"
+description: "Commercial CSPs that lost or expected agency sponsorship can check eligibility and pre-application dates for Rev5 closeout under Lost Sponsor Cohort 2."
+---
+
 # Lost Sponsor (Cohort 2)
 
 If your offering lost its agency sponsor or completed an assessment in anticipation of sponsorship, you may qualify to apply directly to FedRAMP for Rev5 Program Certification in Lost Sponsor Cohort 2.
